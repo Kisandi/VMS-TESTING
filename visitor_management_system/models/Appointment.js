@@ -5,7 +5,7 @@ const Appointment = sequelize.define('Appointment', {
     blacklist_id: {
         type: DataTypes.INTEGER,
         primaryKey: true,
-        autoIncrement: false,     kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk
+        autoIncrement: false,     
     },
     blocked_at: {
         type: DataTypes.DATETIME,
