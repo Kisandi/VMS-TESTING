@@ -2,27 +2,37 @@ const { Sequelize, DataTypes } = require('sequelize');
 const sequelize = require('../config/db.js'); // Import the sequelize instance
 
 const Appointment = sequelize.define('Appointment', {
-    blacklist_id: {
+    appointment_id: {
         type: DataTypes.INTEGER,
         primaryKey: true,
         autoIncrement: false,
     },
-    blocked_at: {
-        type: DataTypes.DATETIME,
+    created_at: {
+        type: DataTypes.DATE,
         allowNull: false,
     },
-    blocked_by_user_id: {
-        type: DataTypes.INTEGER,
+    requested_date_time: {
+        type: DataTypes.DATE,
         unique: false,
         allowNull: false,
     },
-    reason: {
+    purpose: {
+        type: DataTypes.STRING,
+        unique: false,
+        allowNull: false,
+    },
+    duration: {
+        type: DataTypes.STRING,
+        unique: false,
+        allowNull: false,
+    },
+    approval_status: {
         type: DataTypes.STRING,
         unique: false,
         allowNull: false,
     },
 }, {
-    tableName: 'blacklist', // The name of the table in your database
+    tableName: 'appointment', // The name of the table in your database
 });
 
 module.exports = Appointment;
