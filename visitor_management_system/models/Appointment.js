@@ -5,7 +5,7 @@ const Appointment = sequelize.define('Appointment', {
     appointment_id: {
         type: DataTypes.INTEGER,
         primaryKey: true,
-        autoIncrement: false,
+        autoIncrement: false,     
     },
     created_at: {
         type: DataTypes.DATE,
